@@ -21,7 +21,7 @@ int main()
 
         for (int j = 0; j < word_1.size(); j++)
         {
-            char letter = word_1[j]; // letter 就是目前抓到的字母
+            char letter = word_1[j]; // letter is the current letter
             U = letter - 'a';
 
             count1[U]++;
